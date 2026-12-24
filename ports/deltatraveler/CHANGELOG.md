@@ -1,5 +1,15 @@
 # DELTATRAVELER changelog
 
+## v1.0 — 2026-12-25
+
+- Default Motion presentation at up to 60 Hz with original 30 Hz logic; instant menu SOUL transitions, stable camera-anchored UI, authored shaking retained. Black Frames removed.
+- Restored post-Section-2 title floating SOUL and matched original artwork, animation, progression and Extras/Starting Flavor menus. Fixed the full selected-save time.
+- Transactional save publication, exact original payload, previous complete generation backup, recovery and intentional erase.
+- Lossless default native patcher compact data: approximately 55.6% smaller installed tree, 5,545 exact texture payloads verified; original-data fallback.
+- Optimized texture prefetch, palette delivery, resource index, original battle-background hot paths, repeated object queries, interpolation history and short repeated effects.
+- 21 native local trophies including TRAVELER platinum; guide included.
+- Section 2/3 routes, original menu behavior and stress scenarios verified in Linux/Vita3K; physical Vita Obliteration completion reported on earlier preview. Full Pacifist completion and sustained physical 60 Hz remain unverified.
+
 ## v0.8 (beta) — 2026-12-24
 
 - Fixed Section 3 X/O ice collision geometry, slide direction and duplicate fall triggers. Kris falls over the original 40 frames rather than 10.
