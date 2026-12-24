@@ -19,7 +19,7 @@ Both assets are hosted on the dedicated versioned release; SHA-256 digests match
 
 Extract and run the native desktop patcher, choose the original Windows Classic 3.0.13 ZIP or extracted folder, select the output ZIP and click **Prepare game data**. It validates 276 game files, generates the two matching Unity schemas locally from pinned metadata and creates the Vita filesystem layout. No browser, WebView, Python or command-line setup required. Linux uses your desktop GTK 3 runtime; Windows uses Win32 controls. All 278 produced files matched the reference in Linux native GUI tests for both input modes; Windows executable cross-built but not runtime-tested on Windows.
 
-The reusable [OtterUI native toolkit](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/OtterUI-Source.zip) is available separately with a checksum example.
+The reusable [OtterUI native toolkit](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/OtterUI-Source.zip) is available separately with a checksum example.
 
 ### Installation
 
