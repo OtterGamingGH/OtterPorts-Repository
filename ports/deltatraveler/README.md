@@ -4,7 +4,12 @@ An unofficial experimental PS Vita port of DELTATRAVELER Classic 3.0.13, based o
 
 ## Current preview
 
-2026-12-24 Section 3 checkpoint. See [changelog](CHANGELOG.md) and [build manifest](manifest.json). Public release downloads are pending publication.
+2026-12-24 Section 3 checkpoint. See [changelog](CHANGELOG.md) and [build manifest](manifest.json). **Downloads:**
+
+- [VPK](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-Vita-Preview.vpk)
+- [Source checkpoint ZIP](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-Radical-WIP-Source.zip)
+
+Both assets are hosted on the rolling release and their SHA-256 digests match the verified preview build.
 
 ### Installation
 
