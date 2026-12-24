@@ -6,7 +6,7 @@ A central home for current and future OtterPorts game ports, with downloads, ins
 
 | Game | Platform | Current release |
 | --- | --- | --- |
-| [DELTATRAVELER](ports/deltatraveler/) | PlayStation Vita / PS TV | [v0.8 (beta)](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/tag/deltatraveler%2Fv0.8) |
+| [DELTATRAVELER](ports/deltatraveler/) | PlayStation Vita / PS TV | [v1.0](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/tag/deltatraveler%2Fv1.0) |
 
 ## Downloads and updates
 
