@@ -1,15 +1,15 @@
 # DELTATRAVELER — PS Vita
 
-An unofficial experimental PS Vita port of DELTATRAVELER Classic 3.0.13, based on the [Radical](https://github.com/xob0t/radical) engine reimplementation with original managed game logic compiled ahead of time.
+An unofficial PS Vita port of DELTATRAVELER Classic 3.0.13, based on the [Radical](https://github.com/xob0t/radical) engine reimplementation with original managed game logic compiled ahead of time.
 
-## Current preview
+## v0.8 (beta)
 
-2026-12-24 Section 3 checkpoint. See [changelog](CHANGELOG.md) and [build manifest](manifest.json). **Downloads:**
+Physical Vita playtesting reached the final boss of Section 3 on the Obliteration route. Full completion and the Pacifist route still need verification. See [changelog](CHANGELOG.md) and [build manifest](manifest.json). **Downloads:**
 
-- [VPK](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita.vpk)
-- [Source checkpoint ZIP](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Source.zip)
+- [VPK](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-v0.8.vpk)
+- [Source checkpoint ZIP](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-v0.8-Source.zip)
 
-Both assets are hosted on the rolling release and their SHA-256 digests match the verified preview build.
+Both assets are hosted on the rolling release and their SHA-256 digests match the v0.8 build. The unversioned assets are the older preview.
 
 ### Native data patcher 1.1 (recommended)
 
@@ -32,7 +32,7 @@ The original game, soundtrack, game data, firmware and shader compiler are not d
 
 ### Known limitations
 
-This is a work-in-progress port; full story completion, all route outcomes and sustained physical Vita performance have not been verified. Report the exact build, hardware or emulator, reproduction steps and logs when filing an issue.
+This is a beta port. Full story completion, the Pacifist route and sustained physical Vita performance benchmarks remain unverified. Report the exact build, hardware or emulator, reproduction steps and logs when filing an issue.
 
 ### Credits
 
