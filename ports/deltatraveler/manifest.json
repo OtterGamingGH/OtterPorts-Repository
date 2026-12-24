@@ -3,48 +3,54 @@
   "slug": "deltatraveler",
   "platform": "PS Vita",
   "original_game_version": "3.0.13",
-  "preview": "2026-12-24-v0.8",
-  "status": "beta",
+  "preview": "2026-12-25-v1.0",
+  "status": "release",
   "publication": "published",
-  "release_tag": "deltatraveler/v0.8",
+  "release_tag": "deltatraveler/v1.0",
   "assets": [
     {
-      "name": "Deltatraveler-PSVita-v0.8.vpk",
-      "size_bytes": 10447253,
-      "sha256": "614eb7b2e49db189e9c87aa2261ddc41eed46f230019a55b306c657e5c3c9898",
-      "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-v0.8.vpk"
+      "name": "Deltatraveler-PSVita-v1.0.vpk",
+      "size_bytes": 10565038,
+      "sha256": "8d4beeec57b0550414b852a3c84a8e3d50d62570befbaf5df05afed9af2c793b",
+      "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv1.0/Deltatraveler-PSVita-v1.0.vpk"
     },
     {
-      "name": "Deltatraveler-PSVita-v0.8-Source.zip",
-      "size_bytes": 802266,
-      "sha256": "0312010e0796b36df1e07de49d3cec1f644c80af61ec718dcbc1547578e7f816",
-      "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-v0.8-Source.zip"
+      "name": "Deltatraveler-PSVita-v1.0-Source.zip",
+      "size_bytes": 1103366,
+      "sha256": "8cfaa29e303cfd2bd8024a6eca92e0cab7deb1306a799343dd1857a92608cd3e",
+      "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv1.0/Deltatraveler-PSVita-v1.0-Source.zip"
+    },
+    {
+      "name": "Deltatraveler-PSVita-v1.0-Trophy-Guide.md",
+      "size_bytes": 3525,
+      "sha256": "1a03e78de6afc23c8daccc39190f7a4afefcec1998843b0695b3827fd874d2e1",
+      "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv1.0/Deltatraveler-PSVita-v1.0-Trophy-Guide.md"
     }
   ],
   "patcher": {
-    "version": "1.1",
+    "version": "1.0",
     "platforms": [
       "Windows x64",
       "Linux x64"
     ],
     "assets": [
       {
-        "name": "Deltatraveler-PSVita-Patcher-Windows.zip",
-        "size_bytes": 2695103,
-        "sha256": "0dd4ecdcee837afd1fc55b1fb7f771cf06965a308a2f1c49f13af65bd219b2f0",
-        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Windows.zip"
+        "name": "Deltatraveler-PSVita-v1.0-Patcher-Windows.zip",
+        "size_bytes": 3474858,
+        "sha256": "b07d6cd1010bbb0061bcd7414a37fd864fb06c24c87828e394fc7f1c83e53280",
+        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv1.0/Deltatraveler-PSVita-v1.0-Patcher-Windows.zip"
       },
       {
-        "name": "Deltatraveler-PSVita-Patcher-Linux.zip",
-        "size_bytes": 2692401,
-        "sha256": "b25ffeab98c6a7cc6714e4e12b7c8d3290f6c26f9cf78d7f2bdef13d8c7a97f0",
-        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Linux.zip"
+        "name": "Deltatraveler-PSVita-v1.0-Patcher-Linux.zip",
+        "size_bytes": 3473820,
+        "sha256": "de3bfd364145fe5d87714ada578c5374194e7341e47694ecd2705000fa8ac735",
+        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv1.0/Deltatraveler-PSVita-v1.0-Patcher-Linux.zip"
       },
       {
-        "name": "Deltatraveler-PSVita-Patcher-Source.zip",
-        "size_bytes": 44863,
-        "sha256": "092f99a05dcc6093416229c613eb167e461e1636bcbbb229716939ba29d60503",
-        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Source.zip"
+        "name": "Deltatraveler-PSVita-v1.0-Patcher-Source.zip",
+        "size_bytes": 820260,
+        "sha256": "d6192214c434957c7c24e57be61a2424d3bafa7974d91f5a0054ec642c3a247d",
+        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv1.0/Deltatraveler-PSVita-v1.0-Patcher-Source.zip"
       }
     ],
     "ui": "native Win32 / GTK 3",
@@ -53,9 +59,11 @@
       "size_bytes": 16661,
       "sha256": "ea1c0c43c79840b8145e21637198b713d6fa805670e8ed2e3c9e9629378c0f3a",
       "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/OtterUI-Source.zip"
-    }
+    },
+    "data_mode": "lossless compact by default; original full-data fallback",
+    "testing": "Linux native GTK GUI and folder/ZIP CLI verified; native Win32 x64 cross-built, not runtime-tested."
   },
-  "version": "0.8",
+  "version": "1.0",
   "previous_preview_assets": [
     {
       "name": "Deltatraveler-PSVita.vpk",
@@ -71,8 +79,9 @@
     }
   ],
   "testing": {
-    "physical_vita": "Playtested through to the final boss of Section 3 on the Obliteration route; completion and Pacifist route not verified.",
-    "linux": "Fixed ice-fall, landing, X/O puzzle and transition to Greater Dog tested; snowball collision regression tested."
+    "physical_vita": "Owner reported completing the Obliteration route on earlier previews. Final sustained 60 Hz and Pacifist story completion not independently verified.",
+    "linux": "Combined 3,400 and 4,200 logic tick state/render submission comparisons passed; save transaction and original Unity post-Section-2 title comparisons verified.",
+    "vita3k": "Compact patcher data seven-stage stress, selected-save and transactional save, post-Section-2 title and Extras/Starting Flavor menu verified."
   },
-  "release_url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/tag/deltatraveler%2Fv0.8"
+  "release_url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/tag/deltatraveler%2Fv1.0"
 }
