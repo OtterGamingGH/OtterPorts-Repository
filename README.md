@@ -4,15 +4,15 @@ A central home for current and future OtterPorts game ports, with downloads, ins
 
 ## Ports
 
-| Game | Platform | Status |
+| Game | Platform | Current release |
 | --- | --- | --- |
-| [DELTATRAVELER](ports/deltatraveler/) | PlayStation Vita / PS TV | v0.8 (beta) |
+| [DELTATRAVELER](ports/deltatraveler/) | PlayStation Vita / PS TV | [v0.8 (beta)](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/tag/deltatraveler%2Fv0.8) |
 
 ## Downloads and updates
 
-[**Download the latest ports**](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/tag/downloads)
+[**Browse all releases**](https://github.com/OtterGamingGH/OtterPorts-Repository/releases)
 
-Each port has its own folder, version, changelog and stable download filenames. Builds are distributed independently so updating one port does not require updating the others. See [the release workflow](RELEASING.md).
+Each port has its own folder, changelog, manifest and independently versioned releases. The table above always links to the current release for each port; every update creates its own immutable-by-convention release, leaving past download links working. The repository-wide Latest badge is not a per-port version indicator. See [the release workflow](RELEASING.md).
 
 Original games, their assets and any required proprietary components are separate from OtterPorts' code. Follow each port's installation instructions. All credits and licensing are documented per project.
 
