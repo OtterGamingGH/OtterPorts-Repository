@@ -18,4 +18,4 @@ Original games, their assets and any required proprietary components are separat
 
 ## Reusable tools
 
-- [OtterUI](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/OtterUI-Source.zip): native Win32 / GTK 3 task-window library, independent of game logic. Includes a checksum example to demonstrate reuse.
+- [OtterUI](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/OtterUI-Source.zip): native Win32 / GTK 3 task-window library, independent of game logic. Includes a checksum example to demonstrate reuse.
