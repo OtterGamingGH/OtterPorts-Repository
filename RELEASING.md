@@ -6,7 +6,7 @@ Each port has its own GitHub releases in this repository. Every version gets a d
 
 1. Build and verify the exact VPK, matching source and any redistributable companions for that port. Keep original game data and proprietary dependencies outside public releases.
 2. Update the port changelog with changes and test scope; prepare the new version and SHA-256 manifest. Use an unused version tag and namespaced, versioned asset filenames.
-3. Create a draft release using the new tag, targeting the reviewed commit. Upload the VPK, source archive and changed port-specific companions. Link unchanged dependencies or tools to their existing release. Example using an authenticated GitHub CLI:
+3. Create a draft release using the new tag, targeting the reviewed commit. Upload the VPK, source archive and the compatible port-specific patcher(s) and patcher source, even if those patchers did not change. Link shared reusable tools to their existing release. Example using an authenticated GitHub CLI:
 
    ```sh
    gh release create deltatraveler/v0.9 \
@@ -29,4 +29,4 @@ Create `ports/<port-slug>/README.md`, `CHANGELOG.md` and `manifest.json`; add on
 
 ## Existing downloads
 
-The previous `downloads` release remains available to preserve old links and host the unchanged native data patcher 1.1 and OtterUI toolkit. New port updates use separate releases instead of adding to it.
+The previous `downloads` release remains available to preserve old links and host legacy copies of the native data patcher 1.1 and the shared OtterUI toolkit. New port updates use separate releases instead of adding to it.
