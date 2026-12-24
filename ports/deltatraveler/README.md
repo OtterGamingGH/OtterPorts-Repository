@@ -11,13 +11,15 @@ An unofficial experimental PS Vita port of DELTATRAVELER Classic 3.0.13, based o
 
 Both assets are hosted on the rolling release and their SHA-256 digests match the verified preview build.
 
-### Data patcher (recommended)
+### Native data patcher 1.1 (recommended)
 
 - [Windows x64 patcher](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Windows.zip) (standalone EXE)
 - [Linux x64 patcher](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Linux.zip) (standalone executable)
 - [Patcher source](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Source.zip)
 
-Extract and run the patcher, choose the original Windows Classic 3.0.13 ZIP or extracted folder, click **Prepare game data**, then save the generated `Deltatraveler-PSVita-Data.zip`. It validates 276 game files, generates the two matching Unity schemas locally from pinned metadata and creates the Vita filesystem layout. No Python or command-line setup required. All 278 produced files matched the reference in Linux GUI tests for both input modes; Windows executable cross-built but not runtime-tested on Windows.
+Extract and run the native desktop patcher, choose the original Windows Classic 3.0.13 ZIP or extracted folder, select the output ZIP and click **Prepare game data**. It validates 276 game files, generates the two matching Unity schemas locally from pinned metadata and creates the Vita filesystem layout. No browser, WebView, Python or command-line setup required. Linux uses your desktop GTK 3 runtime; Windows uses Win32 controls. All 278 produced files matched the reference in Linux native GUI tests for both input modes; Windows executable cross-built but not runtime-tested on Windows.
+
+The reusable [OtterUI native toolkit](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/OtterUI-Source.zip) is available separately with a checksum example.
 
 ### Installation
 
