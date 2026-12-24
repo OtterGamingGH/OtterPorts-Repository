@@ -9,13 +9,13 @@ Physical Vita playtesting reached the final boss of Section 3 on the Obliteratio
 - [VPK](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-v0.8.vpk)
 - [Source checkpoint ZIP](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-v0.8-Source.zip)
 
-Both assets are hosted on the dedicated versioned release; SHA-256 digests match the v0.8 build. The earlier rolling release remains available for legacy download links and the unchanged patcher.
+Both assets are hosted on the dedicated versioned release; SHA-256 digests match the v0.8 build. The earlier rolling release remains available for legacy download links. The native patchers and their source are included in this dedicated release.
 
 ### Native data patcher 1.1 (recommended)
 
-- [Windows x64 patcher](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Windows.zip) (standalone EXE)
-- [Linux x64 patcher](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Linux.zip) (standalone executable)
-- [Patcher source](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Source.zip)
+- [Windows x64 patcher](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Windows.zip) (standalone EXE)
+- [Linux x64 patcher](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Linux.zip) (standalone executable)
+- [Patcher source](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Source.zip)
 
 Extract and run the native desktop patcher, choose the original Windows Classic 3.0.13 ZIP or extracted folder, select the output ZIP and click **Prepare game data**. It validates 276 game files, generates the two matching Unity schemas locally from pinned metadata and creates the Vita filesystem layout. No browser, WebView, Python or command-line setup required. Linux uses your desktop GTK 3 runtime; Windows uses Win32 controls. All 278 produced files matched the reference in Linux native GUI tests for both input modes; Windows executable cross-built but not runtime-tested on Windows.
 
