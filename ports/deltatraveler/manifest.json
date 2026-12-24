@@ -32,19 +32,19 @@
         "name": "Deltatraveler-PSVita-Patcher-Windows.zip",
         "size_bytes": 2695103,
         "sha256": "0dd4ecdcee837afd1fc55b1fb7f771cf06965a308a2f1c49f13af65bd219b2f0",
-        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Windows.zip"
+        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Windows.zip"
       },
       {
         "name": "Deltatraveler-PSVita-Patcher-Linux.zip",
         "size_bytes": 2692401,
         "sha256": "b25ffeab98c6a7cc6714e4e12b7c8d3290f6c26f9cf78d7f2bdef13d8c7a97f0",
-        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Linux.zip"
+        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Linux.zip"
       },
       {
         "name": "Deltatraveler-PSVita-Patcher-Source.zip",
         "size_bytes": 44863,
         "sha256": "092f99a05dcc6093416229c613eb167e461e1636bcbbb229716939ba29d60503",
-        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-Patcher-Source.zip"
+        "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-Patcher-Source.zip"
       }
     ],
     "ui": "native Win32 / GTK 3",
