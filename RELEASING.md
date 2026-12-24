@@ -1,26 +1,32 @@
 # Publishing and updating ports
 
-This repository uses a single rolling GitHub release tagged `downloads`. Each port is independently versioned in `ports/<port-slug>/`.
-
-## First-time setup
-
-Create the `downloads` release once. Use a short title such as **OtterPorts Downloads**. Publish only validated, redistributable port files; keep original game data and proprietary dependencies outside the release. All asset basenames must be unique across ports.
+Each port has its own GitHub releases in this repository. Every version gets a distinct namespaced tag, e.g. `deltatraveler/v0.8`, `deltatraveler/v0.9`, or `another-port/v1.0`. Use release titles such as **DELTATRAVELER — PS Vita v0.8 (beta)**. Version tags never move, and published assets are never overwritten.
 
 ## Update just one port
 
-1. Build and verify that port; keep a local backup of the previous downloads.
-2. Update only its changelog, version and checksums under `ports/<port-slug>/`.
-3. Upload only its changed assets to the existing release, keeping their names stable. With an authenticated GitHub CLI:
+1. Build and verify the exact VPK, matching source and any redistributable companions for that port. Keep original game data and proprietary dependencies outside public releases.
+2. Update the port changelog with changes and test scope; prepare the new version and SHA-256 manifest. Use an unused version tag and namespaced, versioned asset filenames.
+3. Create a draft release using the new tag, targeting the reviewed commit. Upload the VPK, source archive and changed port-specific companions. Link unchanged dependencies or tools to their existing release. Example using an authenticated GitHub CLI:
 
    ```sh
-   gh release upload downloads Deltatraveler-PSVita.vpk Deltatraveler-PSVita-Source.zip --clobber --repo OtterGamingGH/OtterPorts-Repository
+   gh release create deltatraveler/v0.9 \
+     Deltatraveler-PSVita-v0.9.vpk \
+     Deltatraveler-PSVita-v0.9-Source.zip \
+     --repo OtterGamingGH/OtterPorts-Repository \
+     --target main \
+     --title "DELTATRAVELER — PS Vita v0.9 (beta)" \
+     --notes-file release-notes.md --draft --prerelease
    ```
 
-   Replace the example filenames with the specific port's validated assets. Do not remove or re-upload other ports' files. For safety keep the prior build until the new asset downloads and hash verification succeed. GitHub's replacement operation removes the existing asset before uploading a new one, so avoid simultaneous updates to the same asset.
-4. Verify the files and checksum. The stable link pattern is `https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/<asset-filename>`.
+4. Verify the draft title, tag, asset names and SHA-256 digests, then publish it. Label beta builds as pre-releases. Never use `--clobber` or delete an earlier release as part of a routine update.
+5. Update only that port's `README.md`, `CHANGELOG.md` and `manifest.json`, and its current-release row in the main README. Point all current links to the newly published release and verify publication. Other ports remain untouched.
 
-Use the port-specific changelog and manifest for version history, not the global release title. A new release is not required for routine updates. If separate historical release snapshots are ever wanted, use tags such as `deltatraveler/v0.1.0` without changing the rolling link.
+GitHub's repository-wide Latest link does not distinguish ports. The repository README and each port's manifest are the canonical per-port latest-version pointers. Individual version URLs remain permanent, e.g. `https://github.com/OtterGamingGH/OtterPorts-Repository/releases/tag/deltatraveler%2Fv0.8`.
 
 ## Add a future port
 
-Create `ports/<port-slug>/README.md`, `CHANGELOG.md` and `manifest.json`; add one row to the main README and upload namespaced assets to the same rolling release. Existing ports are not affected.
+Create `ports/<port-slug>/README.md`, `CHANGELOG.md` and `manifest.json`; add one row to the main README and create the first versioned release using the same workflow. No older ports need to be added or updated.
+
+## Existing downloads
+
+The previous `downloads` release remains available to preserve old links and host the unchanged native data patcher 1.1 and OtterUI toolkit. New port updates use separate releases instead of adding to it.
