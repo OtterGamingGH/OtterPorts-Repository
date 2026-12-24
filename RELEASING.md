@@ -13,7 +13,7 @@ Create the `downloads` release once. Use a short title such as **OtterPorts Down
 3. Upload only its changed assets to the existing release, keeping their names stable. With an authenticated GitHub CLI:
 
    ```sh
-   gh release upload downloads Deltatraveler-Vita-Preview.vpk Deltatraveler-Radical-WIP-Source.zip --clobber --repo OtterGamingGH/OtterPorts-Repository
+   gh release upload downloads Deltatraveler-PSVita.vpk Deltatraveler-PSVita-Source.zip --clobber --repo OtterGamingGH/OtterPorts-Repository
    ```
 
    Replace the example filenames with the specific port's validated assets. Do not remove or re-upload other ports' files. For safety keep the prior build until the new asset downloads and hash verification succeed. GitHub's replacement operation removes the existing asset before uploading a new one, so avoid simultaneous updates to the same asset.
