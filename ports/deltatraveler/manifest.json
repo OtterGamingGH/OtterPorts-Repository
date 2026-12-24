@@ -1,0 +1,22 @@
+{
+  "name": "DELTATRAVELER",
+  "slug": "deltatraveler",
+  "platform": "PS Vita",
+  "original_game_version": "3.0.13",
+  "preview": "2026-12-24-section3",
+  "status": "experimental",
+  "publication": "pending",
+  "release_tag": "downloads",
+  "assets": [
+    {
+      "name": "Deltatraveler-Vita-Preview.vpk",
+      "size_bytes": 10444556,
+      "sha256": "94b2804772b15d89371c5dbe2517a719cec36b589cec774ff2e1a6345d06150a"
+    },
+    {
+      "name": "Deltatraveler-Radical-WIP-Source.zip",
+      "size_bytes": 763906,
+      "sha256": "fa32a4bd2f5e62873b9297857b13c986cf6205008a6859fa6a3a8c29559b1164"
+    }
+  ]
+}
