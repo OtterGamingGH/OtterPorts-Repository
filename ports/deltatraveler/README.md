@@ -4,12 +4,12 @@ An unofficial PS Vita port of DELTATRAVELER Classic 3.0.13, based on the [Radica
 
 ## v0.8 (beta)
 
-Physical Vita playtesting reached the final boss of Section 3 on the Obliteration route. Full completion and the Pacifist route still need verification. See [changelog](CHANGELOG.md) and [build manifest](manifest.json). **Downloads:**
+Physical Vita playtesting reached the final boss of Section 3 on the Obliteration route. Full completion and the Pacifist route still need verification. See the [dedicated GitHub release](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/tag/deltatraveler%2Fv0.8), [changelog](CHANGELOG.md) and [build manifest](manifest.json). **Downloads:**
 
-- [VPK](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-v0.8.vpk)
-- [Source checkpoint ZIP](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/downloads/Deltatraveler-PSVita-v0.8-Source.zip)
+- [VPK](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-v0.8.vpk)
+- [Source checkpoint ZIP](https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler%2Fv0.8/Deltatraveler-PSVita-v0.8-Source.zip)
 
-Both assets are hosted on the rolling release and their SHA-256 digests match the v0.8 build. The unversioned assets are the older preview.
+Both assets are hosted on the dedicated versioned release; SHA-256 digests match the v0.8 build. The earlier rolling release remains available for legacy download links and the unchanged patcher.
 
 ### Native data patcher 1.1 (recommended)
 
